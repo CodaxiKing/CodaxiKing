@@ -80,7 +80,7 @@ I enjoy turning ideas into interfaces, exploring new tools, and learning through
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17](https://github.com/CodaxiKing/PetLive/pull/17) in [CodaxiKing/PetLive](https://github.com/CodaxiKing/PetLive)
+1. 🎉 Merged PR [#19](https://github.com/CodaxiKing/PetLive/pull/19) in [CodaxiKing/PetLive](https://github.com/CodaxiKing/PetLive)
 <!--END_SECTION:activity-->
 
 <div align="center">
